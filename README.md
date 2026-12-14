@@ -3,7 +3,7 @@
 </p>
 
  <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Full-Stack+MERN+Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=1000&repeat=false&color=00E5FF&center=true&vCenter=true&width=500&lines=Full-Stack+MERN+Developer" />
 </p>
 
  ## Hi there👋 I'm Meganathan
@@ -11,21 +11,6 @@
 - ⚡Aspiring Full-Stack Engineer building modern web apps with the MERN stack. Always learning, shipping, and debugging.
 - 🎨 Building responsive and interactive web applications.
 - 🌱 Constantly learning new technologies and improving my skills.
-
-
-```javascript
-const developer = {
-  role: "Full-Stack MERN Developer",
-  code: ["JavaScript","HTML5", "CSS3"],
-  technologies: {
-    frontEnd: ["React", "Redux", "Tailwind CSS"],
-    backEnd: ["Node.js", "Express.js", "REST APIs"],
-    databases: ["MongoDB", "Firebase"],
-    currentlyExploring: ["TypeScript","Next.js"],
-  },
-  currentFocus: "Building scalable & responsive web applications"
-};
-```
 
 <br>
 
